@@ -3,8 +3,10 @@ Att-MSR-GraphSAGE: Attention-Guided Multi-Scale Residual Graph Neural Network fo
 **Overview**
 This repository contains the complete implementation of Att-MSR-GraphSAGE, a novel attention-guided multi-scale residual graph neural network developed for human-centric stress factor analysis and classification.
 The model integrates multi-scale residual propagation, channel-wise attention fusion, and graph-based relational reasoning to achieve superior interpretability and accuracy in modeling student stress factors from survey-derived data.
+
+
 **Key Features**
-Dataset: Student Stress-Level Dataset (1100 × 21) with 3 stress categories — Low (0), Moderate (1), and High (2).
+Dataset: Student Stress-Level Dataset (1100 × 21) with 3 stress categories — Low (0), Moderate (1), and High (2).(https://www.kaggle.com/datasets/mdsultanulislamovi/student-stress-monitoring-datasets)
 
 Graph Construction: Cosine similarity–based k-NN graph (k=8) using Scikit-learn, generating a topology-aware adjacency structure (1100×1100).
 
